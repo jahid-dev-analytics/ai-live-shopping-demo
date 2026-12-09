@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Live Console</title>
+  <link rel="stylesheet" href="/studio.css">
+</head>
+<body>
+  <main>
+    <header><h1>Shopping Live Console</h1><p id="mode">Connecting to local server…</p></header>
+    <section class="workspace">
+      <section aria-label="Broadcast preview">
+        <div class="stage">
+          <div id="standby" class="standby"><span>Broadcast preview</span><strong id="product">Wireless Earbuds</strong><span>AI shopping host</span></div>
+          <video id="avatar" autoplay playsinline hidden></video>
+          <span class="badge">AI host</span>
+          <p id="caption" aria-live="polite"></p>
+        </div>
+        <div class="controls">
+          <button id="start" disabled>Start avatar</button>
+          <button id="stop" disabled>Stop avatar</button>
+          <button id="facebook" disabled>Read Facebook comments</button>
+        </div>
+        <p role="status" id="status"></p>
+      </section>
+      <section class="comments" aria-labelledby="questions">
+        <h2 id="questions">Viewer questions</h2>
+        <div id="log" role="log" aria-label="Recent questions and answers"></div>
+        <div class="samples">
+          <button type="button" data-question="What's the price?">Price</button>
+          <button type="button" data-question="Is it in stock?">Stock</button>
+          <button type="button" data-question="How much is delivery?">Delivery</button>
+        </div>
+        <form id="question-form">
+          <label for="question">Simulate a comment</label>
+          <div class="entry"><input id="question" maxlength="500" required placeholder="Ask about the product"><button>Send</button></div>
+        </form>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="/studio.js"></script>
+</body>
+</html>
